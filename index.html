@@ -10,7 +10,7 @@
 <link rel="icon" type="image/png" href="https://aoilharoo-afk.github.io/uljin/icon.png">
 <style>
 :root{--green:#3b6e8c;--green2:#5e8ea8;--pale:#e6f0f5;--pale2:#f2f7fa;--ink:#1f313d;--muted:#677985;--line:#dce6ec;--cream:#fafcfd;--white:#fff;--shadow:0 8px 24px rgba(31,49,61,.07)}
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--cream);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Noto Sans KR",sans-serif;font-size:16px;line-height:1.55}button,a{font:inherit}button{cursor:pointer}.wrap{max-width:760px;margin:0 auto;padding:0 16px 104px}.hero{padding:24px 0 14px}.eyebrow{font-size:12px;letter-spacing:.16em;color:var(--green);font-weight:800}.hero h1{font-size:29px;line-height:1.2;margin:7px 0 6px;letter-spacing:-.04em}.hero p{margin:0;color:var(--muted);font-size:14px}.topline{display:flex;align-items:center;justify-content:space-between;gap:12px}.pill{background:var(--pale);color:var(--green);padding:6px 11px;border-radius:999px;font-size:12px;font-weight:800;white-space:nowrap}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--cream);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Noto Sans KR",sans-serif;font-size:16px;line-height:1.55}button,a,input,select{font:inherit}button{cursor:pointer}.wrap{max-width:760px;margin:0 auto;padding:0 16px 104px}.hero{padding:24px 0 14px}.eyebrow{font-size:12px;letter-spacing:.16em;color:var(--green);font-weight:800}.hero h1{font-size:29px;line-height:1.2;margin:7px 0 6px;letter-spacing:-.04em}.hero p{margin:0;color:var(--muted);font-size:14px}.topline{display:flex;align-items:center;justify-content:space-between;gap:12px}.pill{background:var(--pale);color:var(--green);padding:6px 11px;border-radius:999px;font-size:12px;font-weight:800;white-space:nowrap}
 
 .section-head{display:flex;justify-content:space-between;align-items:end;margin:22px 0 11px;gap:8px}.section-head h2{font-size:19px;margin:0;letter-spacing:-.03em}.section-head p{font-size:12px;color:var(--muted);margin:0}
 .poster-shell{position:relative}.poster{border-radius:22px;overflow:hidden;background:linear-gradient(140deg,#e3eff5,#f6f4ec);min-height:210px;padding:19px 19px 38px;position:relative;box-shadow:var(--shadow);border:1px solid #d9e6ed;touch-action:pan-y;cursor:grab}.poster:after{content:"";position:absolute;width:180px;height:180px;border-radius:50%;right:-45px;top:-48px;background:rgba(255,255,255,.5)}.poster-top{position:relative;z-index:1;display:flex;justify-content:space-between;align-items:center}.poster-day{font-size:12px;font-weight:900;color:var(--green);letter-spacing:.12em}.poster-date{font-size:13px;color:var(--muted);font-weight:700}.poster h3{position:relative;z-index:1;font-size:24px;line-height:1.25;letter-spacing:-.04em;margin:17px 0 7px;max-width:88%}.poster-desc{position:relative;z-index:1;color:#546a78;font-size:14px;margin:0;max-width:85%}.poster-chips{position:relative;z-index:1;display:flex;flex-wrap:wrap;gap:7px;margin-top:14px}.poster-chip{font-size:12px;border:1px solid rgba(59,110,140,.2);background:rgba(255,255,255,.72);padding:5px 9px;border-radius:999px;color:#395f75}
@@ -55,21 +55,24 @@
 .info-card strong{color:var(--green);font-weight:800}
 
 /* 코스 선택 매트릭스 테이블 */
-.picker-toolbar{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:12px;flex-wrap:wrap}
-.tool-btn{border:1px solid var(--line);background:#fff;color:var(--green);border-radius:10px;padding:8px 12px;font-size:12px;font-weight:800}
+.picker-toolbar{display:flex;justify-content:space-between;align-items:center;gap:6px;margin-bottom:12px;flex-wrap:wrap}
+.tool-btn{border:1px solid var(--line);background:#fff;color:var(--green);border-radius:10px;padding:8px 11px;font-size:12px;font-weight:800;white-space:nowrap}
 .tool-btn.primary{background:var(--green);color:#fff;border-color:var(--green)}
+.tool-btn.accent{background:#eef6fa;border-color:#b8d4e3;color:#275670}
 .cat-card{background:#fff;border:1px solid var(--line);border-radius:16px;overflow:hidden;margin-bottom:14px;box-shadow:var(--shadow)}
 .cat-head{background:var(--pale2);padding:11px 14px;font-size:14px;font-weight:900;color:var(--green);border-bottom:1px solid var(--line);display:flex;justify-content:space-between;align-items:center}
 .cat-head span{font-size:11.5px;font-weight:700;color:var(--muted)}
 .matrix-table{width:100%;border-collapse:collapse;table-layout:fixed}
 .matrix-table th{font-size:12px;color:var(--muted);font-weight:800;padding:9px 4px;border-bottom:1px solid var(--line);background:#fcfdfe}
 .matrix-table th:first-child{text-align:left;padding-left:14px;width:auto}
-.matrix-table th.day-col{width:56px;text-align:center}
+.matrix-table th.day-col{width:54px;text-align:center}
 .matrix-table td{padding:11px 4px;border-bottom:1px solid #f1f5f8;vertical-align:middle}
 .matrix-table tr:last-child td{border-bottom:0}
 .matrix-table td:first-child{padding-left:14px;padding-right:6px}
 .place-name{font-size:14px;font-weight:800;color:var(--ink);display:flex;align-items:center;gap:5px;flex-wrap:wrap}
 .area-tag{font-size:10.5px;font-weight:700;color:var(--green);background:var(--pale);padding:2px 6px;border-radius:6px}
+.custom-tag{font-size:10px;font-weight:800;color:#8c5a18;background:#fff2db;padding:2px 6px;border-radius:6px}
+.del-btn{border:1px solid #f0cfd0;background:#fff6f6;color:#c94a4a;font-size:10.5px;font-weight:800;padding:2px 6px;border-radius:6px;margin-left:2px}
 .place-sub{font-size:11.5px;color:var(--muted);margin-top:2px;line-height:1.35;word-break:keep-all}
 .chk-cell{text-align:center}
 .chk-wrap{display:inline-flex;align-items:center;justify-content:center;width:36px;height:36px;cursor:pointer}
@@ -96,7 +99,25 @@
 .guide-card h4{font-size:15px;margin:0 0 9px}.kv{display:grid;grid-template-columns:92px 1fr;gap:7px;font-size:13px;padding:6px 0;border-bottom:1px solid #f0f4f7}.kv:last-child{border:0}.kv span:first-child{color:var(--muted)}.kv b{font-weight:700}
 .big-time{background:var(--pale);color:var(--green);font-size:14px;line-height:1.4;font-weight:800;border-radius:10px;padding:8px 11px;display:inline-block;margin-bottom:8px;word-break:keep-all}
 
-/* 하단 네비게이션 (5탭) */
+/* 장소 추가 모달 */
+.modal-backdrop{position:fixed;inset:0;background:rgba(19,34,44,.52);z-index:60;display:none;align-items:center;justify-content:center;padding:16px;backdrop-filter:blur(4px)}
+.modal-backdrop.open{display:flex}
+.modal-card{background:#fff;width:100%;max-width:420px;border-radius:20px;padding:20px;box-shadow:0 16px 40px rgba(0,0,0,.2);animation:pop .18s ease-out}
+@keyframes pop{from{transform:scale(.95);opacity:0}to{transform:scale(1);opacity:1}}
+.modal-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:14px}
+.modal-head h3{margin:0;font-size:18px;letter-spacing:-.03em}
+.modal-close{border:0;background:var(--pale2);color:var(--muted);width:32px;height:32px;border-radius:50%;font-size:18px;display:grid;place-items:center}
+.form-group{margin-bottom:12px}
+.form-group label{display:block;font-size:12.5px;font-weight:800;color:var(--ink);margin-bottom:5px}
+.form-group input,.form-group select{width:100%;border:1px solid var(--line);border-radius:11px;padding:10px 12px;font-size:14px;background:#fcfdfe;color:var(--ink)}
+.form-group input:focus,.form-group select:focus{outline:none;border-color:var(--green);background:#fff}
+.form-hint{font-size:11.5px;color:var(--muted);margin-top:4px;line-height:1.4}
+.modal-actions{display:flex;gap:8px;margin-top:16px}
+.modal-actions button{flex:1;padding:11px;border-radius:12px;font-size:14px;font-weight:800;border:1px solid var(--line);background:#fff;color:var(--muted)}
+.modal-actions button.submit{background:var(--green);border-color:var(--green);color:#fff}
+.modal-actions button:disabled{opacity:.6;cursor:wait}
+
+/* 하단 네비게이션 */
 .bottom-nav{position:fixed;bottom:0;left:0;right:0;z-index:30;background:rgba(255,255,255,.95);border-top:1px solid var(--line);padding:8px 10px calc(8px + env(safe-area-inset-bottom));display:flex;justify-content:center;backdrop-filter:blur(12px)}.bottom-inner{width:100%;max-width:720px;display:grid;grid-template-columns:repeat(5,1fr);gap:4px}.bottom-inner button{border:0;background:transparent;color:var(--muted);font-size:10.5px;padding:4px 2px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px}.bottom-inner button svg{width:20px;height:20px;stroke:currentColor;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;display:block}.bottom-inner button.active{color:var(--green);font-weight:900}
 
 .footer{text-align:center;color:#8fa0ab;font-size:11px;padding:24px 0 4px}
@@ -106,7 +127,7 @@
   .navtabs button{font-size:11px}
   .circle-btn{width:35px;height:35px;font-size:18px}
   .poster-open{padding:8px 10px;font-size:12px}
-  .matrix-table th.day-col{width:48px}
+  .matrix-table th.day-col{width:46px}
   .map-place .place-actions{padding-left:0}
 }
 </style>
@@ -154,30 +175,31 @@
   <div class="info-card">
    <div class="ico">🦀</div>
    <h3>핵심 맛집</h3>
-   <p><strong>윤정대게수산 후포리 본점</strong><br>경북 울진군 울진대게로 169-49<br>1일차 기본 반영 완료</p>
+   <p><strong>윤정대게수산 후포리 본점</strong><br>울진대게로 169-49<br>숙소와 차로 약 2~3분 거리</p>
   </div>
   <div class="info-card">
-   <div class="ico">🏨</div>
-   <h3>숙소 정보</h3>
-   <p><strong>미정 (확인 후 업데이트)</strong><br>체크인 15:00 · 아웃 11:00<br>확정 시 지도·일정 추가 가능</p>
+   <div class="ico">🏡</div>
+   <h3>확정 숙소</h3>
+   <p><strong>우리외가집 (후포리)</strong><br>울진군 후포면 울진대게로 243<br>1일차 코스 자동 반영 완료</p>
   </div>
   <div class="info-card">
-   <div class="ico">✅</div>
-   <h3>맞춤 코스 조립</h3>
-   <p><strong>[코스 선택] 탭 활용</strong><br>1일차·2일차 체크 시<br>일정과 지도에 즉시 반영</p>
+   <div class="ico">➕</div>
+   <h3>나만의 장소 추가</h3>
+   <p><strong>장소명만 입력하면 자동 연결</strong><br>지도 핀 · 길찾기 자동 생성<br>[코스 선택] 탭에서 바로 등록</p>
   </div>
  </div>
- <div class="note">상단 <strong>[코스 선택]</strong> 탭에서 가고 싶은 액티비티·맛집·카페를 체크하면, <strong>[일정]</strong>과 <strong>[지도]</strong> 탭에 선택한 장소만 자동으로 정리됩니다!</div>
+ <div class="note">상단 <strong>[코스 선택]</strong> 탭에서 원하는 장소를 체크하거나 <strong>[+ 장소 직접 추가]</strong>로 새 장소를 등록하면 <strong>[일정]</strong>과 <strong>[지도]</strong>에 자동으로 반영됩니다!</div>
  <div class="section-head"><h2>선택된 일정 미리보기</h2><p id="todayLabel">DAY 1 · 12월 25일</p></div>
  <div id="todaySummary" class="guide-card"></div>
 </section>
 
-<!-- 2. 코스 선택 탭 (매트릭스 체크박스) -->
+<!-- 2. 코스 선택 탭 (매트릭스 체크박스 + 직접 추가) -->
 <section class="panel" id="picker">
- <div class="section-head"><h2>가고 싶은 코스 선택</h2><p>체크하면 일정·지도에 바로 반영</p></div>
+ <div class="section-head"><h2>가고 싶은 코스 선택</h2><p>직접 장소 추가 및 1·2일차 선택</p></div>
  <div class="picker-toolbar">
-  <button type="button" class="tool-btn primary" onclick="shareSelection()">선택 내역 카톡 공유(복사)</button>
-  <div style="display:flex;gap:6px">
+  <button type="button" class="tool-btn primary" onclick="openAddModal()">+ 장소 직접 추가</button>
+  <div style="display:flex;gap:5px;flex-wrap:wrap">
+   <button type="button" class="tool-btn accent" onclick="shareSelection()">카톡 공유(복사)</button>
    <button type="button" class="tool-btn" onclick="resetPreset()">추천 기본값</button>
    <button type="button" class="tool-btn" onclick="clearAll()">전체 해제</button>
   </div>
@@ -198,7 +220,7 @@
  <div class="section-head"><h2>날짜별 이동 지도</h2><p>선택한 장소의 동선과 내비 연결</p></div>
  <div class="map-tools" id="mapDays"></div>
  <div id="map"></div>
- <div class="note">선택한 순서대로 번호가 매겨집니다.<br>실제 도로 이동시간은 내비게이션 버튼을 눌러 확인하세요.</div>
+ <div class="note">선택한 순서대로 번호가 매겨지며 실제 위치 비율에 맞춰 핀이 찍힙니다.<br>실제 도로 이동시간은 내비게이션 버튼을 눌러 확인하세요.</div>
  <div class="map-list" id="mapList"></div>
 </section>
 
@@ -206,22 +228,25 @@
 <section class="panel" id="guide">
  <div class="section-head"><h2>추가 안내사항</h2><p>일정 · 숙소 · 이용 팁</p></div>
  <div class="guide-section">
-  <h3>📅 여행 개요</h3>
+  <h3>🏡 확정 숙소 안내</h3>
   <div class="guide-card">
-   <h4>울진 커플 1박 2일 자차 여행</h4>
-   <div class="big-time">12/25(금) 출발 → 12/26(토) 복귀</div>
-   <div class="kv"><span>이동 수단</span><b>자차 이용</b></div>
-   <div class="kv"><span>동선 팁</span><b>후포(남부) ↔ 죽변·덕구(북부) 구간 약 45~50분 소요</b></div>
+   <h4>우리외가집</h4>
+   <div class="big-time">12/25(금) 체크인 → 12/26(토) 체크아웃 · 1박</div>
+   <div class="kv"><span>주소</span><b>경북 울진군 후포면 울진대게로 243</b></div>
+   <div class="kv"><span>위치 특징</span><b>윤정대게수산(울진대게로 169-49)과 같은 도로 라인, 차량 약 2~3분 거리</b></div>
+   <div class="place-actions" style="margin-top:10px">
+    <a class="mini-btn primary" href="https://naver.me/GntmqkBg" target="_blank" rel="noopener">네이버 지도 예약·상세 보기</a>
+    <a class="mini-btn" href="kakaomap://route?ep=36.6865,129.4526&by=car" onclick="event.preventDefault();openKakaoNavi(36.6865,129.4526);">카카오내비</a>
+   </div>
   </div>
  </div>
  <div class="guide-section">
-  <h3>🏨 숙소 안내</h3>
+  <h3>📅 여행 개요</h3>
   <div class="guide-card">
-   <h4>숙소 정보 (확정 전)</h4>
-   <div class="kv"><span>숙박일</span><b>12/25(금) ~ 12/26(토) · 1박</b></div>
-   <div class="kv"><span>숙소명</span><b>미정 (확인 후 업데이트 예정)</b></div>
-   <div class="kv"><span>주소</span><b>—</b></div>
-   <div class="kv"><span>체크인/아웃</span><b>보통 15:00 / 11:00</b></div>
+   <h4>울진 커플 1박 2일 자차 여행</h4>
+   <div class="kv"><span>일정</span><b>2026.12.25(금) ~ 12.26(토)</b></div>
+   <div class="kv"><span>이동 수단</span><b>자차 이용</b></div>
+   <div class="kv"><span>동선 팁</span><b>후포(남부 숙소·대게) ↔ 죽변·덕구(북부) 구간 약 45~50분 소요</b></div>
   </div>
  </div>
  <div class="guide-section">
@@ -237,6 +262,50 @@
 </section>
 
 <div class="footer">ULJIN COUPLE TRIP · 2026 WINTER<br>즐겁고 맛있는 울진 여행 되세요 🦀</div>
+</div>
+
+<!-- 장소 직접 추가 모달 -->
+<div class="modal-backdrop" id="addModal" onclick="if(event.target===this)closeAddModal()">
+ <div class="modal-card">
+  <div class="modal-head">
+   <h3>나만의 장소 직접 추가</h3>
+   <button type="button" class="modal-close" onclick="closeAddModal()" aria-label="닫기">×</button>
+  </div>
+  <form id="addPlaceForm" onsubmit="submitCustomPlace(event)">
+   <div class="form-group">
+    <label for="inName">장소명 *</label>
+    <input id="inName" type="text" placeholder="예: 후포항 회센터, 울진 카페, 백년손님 남서방" required>
+    <div class="form-hint">장소명만 입력하면 울진 지역 실제 위치를 자동으로 찾아 지도와 길찾기에 연결합니다.</div>
+   </div>
+   <div class="form-group">
+    <label for="inCat">카테고리 *</label>
+    <select id="inCat">
+     <option value="맛집">맛집</option>
+     <option value="액티비티 · 관광">액티비티 · 관광</option>
+     <option value="카페">카페</option>
+     <option value="숙소">숙소</option>
+    </select>
+   </div>
+   <div class="form-group">
+    <label for="inArea">권역 (위치 보조 선택)</label>
+    <select id="inArea">
+     <option value="후포">후포 권역 (남부)</option>
+     <option value="죽변">죽변 권역 (북부)</option>
+     <option value="울진읍·근남">울진읍 · 근남 · 망양정</option>
+     <option value="북면·덕구">북면 · 덕구온천</option>
+     <option value="울진 기타">울진 기타 지역</option>
+    </select>
+   </div>
+   <div class="form-group">
+    <label for="inDesc">한 줄 메모 (선택)</label>
+    <input id="inDesc" type="text" placeholder="예: 대게 찜 포장, 오션뷰 브런치 등">
+   </div>
+   <div class="modal-actions">
+    <button type="button" onclick="closeAddModal()">취소</button>
+    <button type="submit" class="submit" id="submitPlaceBtn">위치 찾아서 추가</button>
+   </div>
+  </form>
+ </div>
 </div>
 
 <div class="bottom-nav"><div class="bottom-inner">
@@ -263,16 +332,19 @@
 </div></div>
 
 <script>
-const places = {
+const BASE_PLACES = {
+  // 숙소
+  woori_house: {cat:"숙소", area:"후포", name:"우리외가집", desc:"1박 2일 확정 숙소 · 후포리 대게거리 인근", lat:36.6865, lng:129.4526, addr:"경북 울진군 후포면 울진대게로 243", naverUrl:"https://naver.me/GntmqkBg"},
+
   // 맛집
-  yoonjung: {cat:"맛집", area:"후포", name:"윤정대게수산 후포리 본점", desc:"울진 대게·홍게 메인 맛집 (필수 코스)", lat:36.6805, lng:129.4508, addr:"경북 울진군 후포면 울진대게로 169-49"},
+  yoonjung: {cat:"맛집", area:"후포", name:"윤정대게수산 후포리 본점", desc:"울진 대게·홍게 메인 맛집 (숙소에서 차로 2~3분)", lat:36.6805, lng:129.4508, addr:"경북 울진군 후포면 울진대게로 169-49"},
   jeil:     {cat:"맛집", area:"죽변", name:"제일반점", desc:"생활의달인 비빔짬뽕밥·비빔짬뽕 레트로 맛집", lat:37.0585, lng:129.4198, addr:"경북 울진군 죽변면 죽변중앙로 168"},
   mangyang: {cat:"맛집", area:"근남", name:"망양정횟집", desc:"시원한 해물칼국수와 물회·회덮밥", lat:36.9688, lng:129.4095, addr:"경북 울진군 근남면 망양정로 1030"},
   jukbyeon_hoe: {cat:"맛집", area:"죽변", name:"죽변항 회센터", desc:"동해 자연산 모듬회와 얼큰한 매운탕", lat:37.0569, lng:129.4235, addr:"경북 울진군 죽변면 죽변항길 122"},
   ongsimi:  {cat:"맛집", area:"울진읍", name:"울진 옹심이칼국수", desc:"쫀득한 감자옹심이칼국수 한 끼", lat:36.9912, lng:129.4015, addr:"경북 울진군 울진읍 읍내리 일원"},
 
   // 액티비티 · 관광
-  skywalk:  {cat:"액티비티 · 관광", area:"후포", name:"등기산 스카이워크", desc:"바다 위 20m 유리 다리, 윤정대게수산 인근 산책", lat:36.6788, lng:129.4578, addr:"경북 울진군 후포면 후포리 산141-21"},
+  skywalk:  {cat:"액티비티 · 관광", area:"후포", name:"등기산 스카이워크", desc:"바다 위 20m 유리 다리, 후포리 대표 산책 코스", lat:36.6788, lng:129.4578, addr:"경북 울진군 후포면 후포리 산141-21"},
   skyrail:  {cat:"액티비티 · 관광", area:"죽변", name:"죽변 해안스카이레일", desc:"바다 바로 위를 달리는 커플 필수 모노레일", lat:37.0542, lng:129.4232, addr:"경북 울진군 죽변면 죽변중앙로 235-12"},
   deokgu:   {cat:"액티비티 · 관광", area:"북면", name:"덕구온천 스파월드", desc:"국내 유일 자연용출 온천, 겨울 노천탕 힐링", lat:37.0792, lng:129.2798, addr:"경북 울진군 북면 덕구온천로 924"},
   cablecar: {cat:"액티비티 · 관광", area:"근남", name:"울진 왕피천 케이블카", desc:"왕피천과 동해 바다가 만나는 파노라마 뷰", lat:36.9665, lng:129.4052, addr:"경북 울진군 근남면 엑스포공원길 25"},
@@ -287,24 +359,52 @@ const places = {
   hupo_roast:{cat:"카페", area:"후포", name:"커피볶는집 후포리", desc:"후포항 근처에서 식후 들르기 좋은 로스터리 카페", lat:36.6812, lng:129.4519, addr:"경북 울진군 후포면 울진대게로 176"}
 };
 
+const AREA_FALLBACK = {
+  "후포": {lat:36.6815, lng:129.4520, addr:"경북 울진군 후포면 일원"},
+  "죽변": {lat:37.0560, lng:129.4220, addr:"경북 울진군 죽변면 일원"},
+  "울진읍·근남": {lat:36.9850, lng:129.4050, addr:"경북 울진군 울진읍·근남면 일원"},
+  "북면·덕구": {lat:37.0850, lng:129.3300, addr:"경북 울진군 북면 일원"},
+  "울진 기타": {lat:36.9200, lng:129.4100, addr:"경북 울진군 일원"}
+};
+
 const dayMeta = [
   {date:"12월 25일 · 금요일", short:"12/25 (1일차)", label:"DAY 01"},
   {date:"12월 26일 · 토요일", short:"12/26 (2일차)", label:"DAY 02"}
 ];
 
 const DEFAULT_ROUTES = [
-  ["yoonjung", "skywalk", "mulchi", "cablecar"],
-  ["jeil", "skyrail", "lecafe", "deokgu"]
+  ["skywalk", "yoonjung", "mulchi", "woori_house"],
+  ["cablecar", "jeil", "skyrail", "lecafe"]
 ];
 
-const STORAGE_KEY = "uljin_couple_routes_v1";
+const ROUTES_KEY = "uljin_couple_routes_v2";
+const CUSTOM_KEY = "uljin_custom_places_v1";
+
+let customPlaces = loadCustomPlaces();
+let places = {...BASE_PLACES, ...customPlaces};
 let dayRoutes = loadRoutes();
 let currentDay = 0;
 let currentPanel = "home";
 
+function loadCustomPlaces(){
+  try{
+    const raw = localStorage.getItem(CUSTOM_KEY);
+    if(raw){
+      const obj = JSON.parse(raw);
+      if(obj && typeof obj === "object") return obj;
+    }
+  }catch(e){}
+  return {};
+}
+
+function saveCustomPlaces(){
+  try{ localStorage.setItem(CUSTOM_KEY, JSON.stringify(customPlaces)); }catch(e){}
+  places = {...BASE_PLACES, ...customPlaces};
+}
+
 function loadRoutes(){
   try{
-    const raw = localStorage.getItem(STORAGE_KEY);
+    const raw = localStorage.getItem(ROUTES_KEY);
     if(raw){
       const parsed = JSON.parse(raw);
       if(Array.isArray(parsed) && parsed.length === 2){
@@ -316,7 +416,7 @@ function loadRoutes(){
 }
 
 function saveRoutes(){
-  try{ localStorage.setItem(STORAGE_KEY, JSON.stringify(dayRoutes)); }catch(e){}
+  try{ localStorage.setItem(ROUTES_KEY, JSON.stringify(dayRoutes)); }catch(e){}
 }
 
 const $ = s => document.querySelector(s);
@@ -358,9 +458,10 @@ function renderDaySwitch(){
 
 /* 매트릭스 코스 선택표 렌더링 */
 function renderPicker(){
-  const categories = ["맛집", "액티비티 · 관광", "카페"];
+  const categories = ["숙소", "맛집", "액티비티 · 관광", "카페"];
   $("#pickerContainer").innerHTML = categories.map(cat => {
     const items = Object.entries(places).filter(([, p]) => p.cat === cat);
+    if(!items.length) return "";
     return `
       <div class="cat-card">
         <div class="cat-head">${cat}<span>1일차 · 2일차 체크</span></div>
@@ -376,10 +477,13 @@ function renderPicker(){
             ${items.map(([id, p]) => {
               const c0 = dayRoutes[0].includes(id) ? "checked" : "";
               const c1 = dayRoutes[1].includes(id) ? "checked" : "";
+              const customBadge = p.isCustom
+                ? `<span class="custom-tag">직접추가</span><button type="button" class="del-btn" onclick="deleteCustomPlace('${id}')">삭제</button>`
+                : "";
               return `
                 <tr>
                   <td>
-                    <div class="place-name">${p.name} <span class="area-tag">${p.area}</span></div>
+                    <div class="place-name">${p.name} <span class="area-tag">${p.area}</span>${customBadge}</div>
                     <div class="place-sub">${p.desc}</div>
                   </td>
                   <td class="chk-cell">
@@ -440,12 +544,106 @@ function clearAll(){
 function shareSelection(){
   const d1 = dayRoutes[0].map((id, i) => `${i+1}. ${places[id].name} (${places[id].area})`).join("\n") || "선택 없음";
   const d2 = dayRoutes[1].map((id, i) => `${i+1}. ${places[id].name} (${places[id].area})`).join("\n") || "선택 없음";
-  const text = `[울진 1박 2일 커플 여행 선택 코스]\n\n📅 1일차 (12/25 금)\n${d1}\n\n📅 2일차 (12/26 토)\n${d2}`;
+  const text = `[울진 1박 2일 커플 여행 선택 코스]\n🏡 숙소: 우리외가집 (후포면 울진대게로 243)\n\n📅 1일차 (12/25 금)\n${d1}\n\n📅 2일차 (12/26 토)\n${d2}`;
   if(navigator.clipboard && navigator.clipboard.writeText){
     navigator.clipboard.writeText(text).then(() => alert("선택한 코스가 복사되었습니다! 카톡 채팅창에 붙여넣기 해주세요."));
   } else {
     prompt("아래 내용을 복사해서 카톡에 붙여넣어 주세요:", text);
   }
+}
+
+/* 장소 직접 추가 모달 & 자동 좌표 조회 */
+function openAddModal(){
+  $("#addPlaceForm").reset();
+  $("#addModal").classList.add("open");
+  setTimeout(() => $("#inName").focus(), 60);
+}
+
+function closeAddModal(){
+  $("#addModal").classList.remove("open");
+}
+
+async function geocodeUljinPlace(name, area){
+  const fb = AREA_FALLBACK[area] || AREA_FALLBACK["울진 기타"];
+  const queries = [`경상북도 울진군 ${name}`, `울진 ${name}`, name];
+  for(const q of queries){
+    try{
+      const url = `https://nominatim.openstreetmap.org/search?format=json&limit=3&countrycodes=kr&q=${encodeURIComponent(q)}`;
+      const res = await fetch(url, {headers:{"Accept-Language":"ko"}});
+      if(!res.ok) continue;
+      const data = await res.json();
+      if(Array.isArray(data) && data.length){
+        // 울진군 인근 좌표 범위 내 결과 우선 채택
+        const inUljin = data.find(item => {
+          const la = parseFloat(item.lat), ln = parseFloat(item.lon);
+          return la >= 36.60 && la <= 37.18 && ln >= 129.05 && ln <= 129.60;
+        });
+        if(inUljin){
+          const cleanAddr = (inUljin.display_name || "").split(",").slice(0, 3).reverse().join(" ").trim();
+          return {
+            lat: parseFloat(inUljin.lat),
+            lng: parseFloat(inUljin.lon),
+            addr: cleanAddr || fb.addr,
+            exact: true
+          };
+        }
+      }
+    }catch(e){}
+  }
+  // 검색 실패 시 권역 기준 소폭 분산 좌표 반환
+  const jitter = () => (Math.random() - 0.5) * 0.008;
+  return {lat: fb.lat + jitter(), lng: fb.lng + jitter(), addr: `${fb.addr} (${name})`, exact: false};
+}
+
+async function submitCustomPlace(e){
+  e.preventDefault();
+  const name = $("#inName").value.trim();
+  const cat = $("#inCat").value;
+  const area = $("#inArea").value;
+  const descInput = $("#inDesc").value.trim();
+  if(!name) return;
+
+  const btn = $("#submitPlaceBtn");
+  btn.disabled = true;
+  btn.textContent = "실제 위치 찾는 중...";
+
+  const geo = await geocodeUljinPlace(name, area);
+  const id = "custom_" + Date.now();
+  customPlaces[id] = {
+    cat,
+    area: area.split("·")[0],
+    name,
+    desc: descInput || `${area} 직접 추가 장소`,
+    lat: geo.lat,
+    lng: geo.lng,
+    addr: geo.addr,
+    isCustom: true
+  };
+  saveCustomPlaces();
+
+  btn.disabled = false;
+  btn.textContent = "위치 찾아서 추가";
+  closeAddModal();
+  renderPicker();
+  setDay(currentDay);
+
+  if(geo.exact){
+    alert(`'${name}'의 실제 위치를 찾아 목록에 추가했습니다!\n체크박스로 원하는 날짜를 선택해 주세요.`);
+  } else {
+    alert(`'${name}'을(를) '${area}' 권역 위치로 추가했습니다!\n(네이버 지도 버튼으로는 정확한 상호 검색이 바로 연결됩니다.)`);
+  }
+}
+
+function deleteCustomPlace(id){
+  const target = places[id];
+  if(!target) return;
+  if(!confirm(`'${target.name}' 항목을 삭제할까요?`)) return;
+  delete customPlaces[id];
+  saveCustomPlaces();
+  dayRoutes = dayRoutes.map(arr => arr.filter(x => x !== id));
+  saveRoutes();
+  renderPicker();
+  setDay(currentDay);
 }
 
 /* 길찾기 버튼 3종 */
@@ -455,11 +653,12 @@ function navButtons(id){
   const ios = /iPhone|iPad|iPod/i.test(navigator.userAgent);
   const tmap = ios ? `tmap://route?rGoName=${enc}&rGoX=${p.lng}&rGoY=${p.lat}` : `tmap://route?goalname=${enc}&goalx=${p.lng}&goaly=${p.lat}`;
   const kakao = `kakaomap://route?ep=${p.lat},${p.lng}&by=car`;
-  const naverWeb = `https://map.naver.com/p/search/${enc}`;
+  const naverWeb = p.naverUrl || `https://map.naver.com/p/search/${enc}`;
+  const naverClick = p.naverUrl ? "" : `onclick="event.preventDefault();openNaverPlace('${enc}');"`;
   return `<div class="place-actions">
     <a class="mini-btn primary" href="${tmap}">티맵</a>
-    <a class="mini-btn" href="${kakao}" onclick="event.preventDefault();openKakaoNavi(${p.lat},${p.lng},'${enc}');">카카오내비</a>
-    <a class="mini-btn" href="${naverWeb}" onclick="event.preventDefault();openNaverPlace('${enc}');">네이버 지도</a>
+    <a class="mini-btn" href="${kakao}" onclick="event.preventDefault();openKakaoNavi(${p.lat},${p.lng});">카카오내비</a>
+    <a class="mini-btn" href="${naverWeb}" target="_blank" rel="noopener" ${naverClick}>네이버 지도</a>
   </div>`;
 }
 
@@ -553,7 +752,6 @@ poster.onclick = () => showPanel("schedule");
 /* 울진 해안선 일러스트 동선 지도 SVG */
 function buildUljinSvg(routeIds){
   const W = 680, H = 430;
-  // 울진군 좌표 범위 (서쪽 내륙 ~ 동해 바다, 남쪽 후포 ~ 북쪽 덕구/부구)
   const geo = {minLng:129.10, maxLng:129.58, minLat:36.64, maxLat:37.13};
   const mapBox = {x:48, y:32, w:W-96, h:H-64};
 
@@ -562,7 +760,6 @@ function buildUljinSvg(routeIds){
     y: mapBox.y + ((geo.maxLat - lat) / (geo.maxLat - geo.minLat)) * mapBox.h
   });
 
-  // 울진 육지 영역 (서쪽 경계 -> 북쪽 해안 -> 죽변곶 -> 왕피천 만 -> 후포항 -> 남쪽 경계)
   const landGeo = [
     [37.13, 129.10], [37.13, 129.38], [37.10, 129.40], [37.065, 129.428],
     [37.052, 129.425], [37.01, 129.412], [36.97, 129.410], [36.92, 129.422],
@@ -571,8 +768,6 @@ function buildUljinSvg(routeIds){
   ];
   const landPts = landGeo.map(([la, ln]) => project(la, ln));
   const landD = landPts.map((p, idx) => `${idx===0?"M":"L"} ${p.x.toFixed(1)} ${p.y.toFixed(1)}`).join(" ") + " Z";
-
-  // 해안선만 따로 강조선
   const coastPts = landPts.slice(1, -1);
   const coastD = coastPts.map((p, idx) => `${idx===0?"M":"L"} ${p.x.toFixed(1)} ${p.y.toFixed(1)}`).join(" ");
 
@@ -583,7 +778,7 @@ function buildUljinSvg(routeIds){
         const dx = adjusted[j].x - adjusted[i].x;
         const dy = adjusted[j].y - adjusted[i].y;
         const dist = Math.hypot(dx, dy);
-        const minDist = 38;
+        const minDist = 36;
         if(dist < minDist){
           const ang = dist < 0.1 ? (j * 0.9) : Math.atan2(dy, dx);
           const push = (minDist - dist) * 0.55;
@@ -620,25 +815,23 @@ function buildUljinSvg(routeIds){
   let pinsSvg = "";
   for(let i=0; i<adjusted.length; i++){
     const {x, y} = adjusted[i];
+    const isStay = places[routeIds[i]].cat === "숙소";
+    const fill = isStay ? "#c96a3b" : "#3b6e8c";
     pinsSvg += `
       <g>
-        <circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="15.5" fill="#3b6e8c" stroke="#ffffff" stroke-width="3.4"/>
+        <circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="15.5" fill="${fill}" stroke="#ffffff" stroke-width="3.4"/>
         <text x="${x.toFixed(1)}" y="${(y+4.5).toFixed(1)}" text-anchor="middle" font-size="13" font-weight="900" fill="#ffffff">${i+1}</text>
       </g>
     `;
   }
 
-  // 지역 위치 참고 라벨 (연한 워터마크 느낌)
   const lblJukbyeon = project(37.06, 129.34);
   const lblUljin = project(36.98, 129.32);
   const lblHupo = project(36.68, 129.36);
 
   return `
     <svg class="route-svg" viewBox="0 0 ${W} ${H}" role="img" aria-label="울진 이동 동선 지도">
-      <!-- 동해 바다 배경 -->
       <rect width="${W}" height="${H}" fill="#dff0f7"/>
-
-      <!-- 바다 물결 & 구름 일러스트 -->
       <g fill="#ffffff" opacity="0.78">
         <ellipse cx="560" cy="68" rx="24" ry="10"/><circle cx="549" cy="63" r="11"/><circle cx="566" cy="61" r="13"/>
         <ellipse cx="585" cy="295" rx="20" ry="8.5"/><circle cx="576" cy="291" r="9.5"/><circle cx="590" cy="289" r="11"/>
@@ -648,29 +841,20 @@ function buildUljinSvg(routeIds){
         <path d="M 545 215 Q 554 210 563 215 T 581 215"/>
         <path d="M 535 365 Q 544 360 553 365 T 571 365"/>
       </g>
-
-      <!-- 울진 육지 -->
       <path d="${landD}" fill="#f4f6ee"/>
       <path d="${coastD}" fill="none" stroke="#6d92a6" stroke-width="3.6" stroke-linejoin="round" stroke-linecap="round"/>
-
-      <!-- 산맥 심플 일러스트 -->
       <g fill="#dce8de" stroke="#85a392" stroke-width="2" stroke-linejoin="round">
         <polygon points="145,140 168,108 191,140"/>
         <polygon points="175,145 194,118 213,145"/>
         <polygon points="130,275 154,242 178,275"/>
       </g>
-
-      <!-- 권역 안내 텍스트 -->
       <text x="${lblJukbyeon.x.toFixed(1)}" y="${lblJukbyeon.y.toFixed(1)}" font-size="11" font-weight="800" fill="#89a1ad">죽변·북면 권역</text>
       <text x="${lblUljin.x.toFixed(1)}" y="${lblUljin.y.toFixed(1)}" font-size="11" font-weight="800" fill="#89a1ad">울진읍·망양정</text>
       <text x="${lblHupo.x.toFixed(1)}" y="${lblHupo.y.toFixed(1)}" font-size="11" font-weight="800" fill="#89a1ad">후포리 권역</text>
-
-      <!-- 좌측 상단 DAY 배지 -->
       <g>
         <rect x="16" y="14" width="66" height="24" rx="8" fill="#ffffff" fill-opacity="0.94" stroke="#cfe0e8" stroke-width="1.2"/>
         <text x="49" y="30" text-anchor="middle" font-size="11.5" font-weight="900" fill="#3b6e8c">DAY 0${currentDay+1}</text>
       </g>
-
       ${routesSvg}
       ${pinsSvg}
     </svg>
@@ -687,7 +871,7 @@ function renderMap(){
         return `
           <div class="map-place">
             <div class="map-place-head">
-              <div class="num">${i+1}</div>
+              <div class="num" style="${p.cat==="숙소"?"background:#c96a3b":""}">${i+1}</div>
               <div class="map-place-info">
                 <b>${p.name} <span class="area-tag">${p.area}</span></b>
                 <small>${p.addr}</small>
